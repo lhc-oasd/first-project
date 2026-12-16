@@ -4,5 +4,18 @@
   "createdAt": "2026-12-16T15:14:51.665Z",
   "filename": "1a7c9cb6-47e3-41a5-a661-2afe6d2e4c1d.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "38ce8e14-eb1b-414a-a70a-a0e1ab175470",
+      "role": "user",
+      "content": "멀티 커서봇을 깃허브에서 찾아봐\n그리고 그걸 codex에 어떻게 사뇽할수있는비",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-16T15:16:34.638Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
